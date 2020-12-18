@@ -6,3 +6,4 @@
   
 **데일리 스크럼**
 * [20.12.17](https://github.com/JunHyeok96/web-project/wiki/20.12.17)
+* [20.12.18](https://github.com/JunHyeok96/web-project/wiki/20.12.18)
