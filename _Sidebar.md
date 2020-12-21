@@ -9,6 +9,14 @@
 * [20.12.17](https://github.com/JunHyeok96/web-project/wiki/20.12.17-%EB%8F%84%EB%A9%94%EC%9D%B8-%EC%84%A4%EA%B3%84-%ED%9A%8C%EC%9D%98)  
   
 <details>
+ <summary> <b>회의록</b> </summary>
+  <ul>
+   <li> <a href="https://github.com/JunHyeok96/web-project/wiki/20.12.21-%EA%B8%B0%ED%9A%8D%EC%84%9C,-TDD,-CI,-CD-%EA%B4%80%EB%A0%A8-%ED%9A%8C%EC%9D%98"> 20.12.21
+  </ul>
+</details>
+
+
+<details>
  <summary> <b>데일리 스크럼</b> </summary>
   <ul>
    <li> <a href="https://github.com/JunHyeok96/web-project/wiki/20.12.17"> 20.12.17
